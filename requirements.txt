@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+# Optional, only for the real-SLM protocol of Appendix B (RUN_REAL_SLM = True):
+# torch, transformers, datasets, accelerate

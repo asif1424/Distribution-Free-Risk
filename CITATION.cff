@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Distribution-Free Risk-Controlled Adaptive Evidence Acquisition for Hallucination-Resistant Small Language Models (code)"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+license: MIT
+repository-code: "https://github.com/asif1424/Distribution-Free-Risk"
+date-released: 2026-12-06
+preferred-citation:
+  type: article
+  title: "Distribution-Free Risk-Controlled Adaptive Evidence Acquisition for Hallucination-Resistant Small Language Models"
+  authors:
+    - family-names: Rahaman
+      given-names: Asifur
+      orcid: "https://orcid.org/0009-0005-0653-7970"
+  year: 2026
