@@ -1,4 +1,4 @@
-# RC-AEA: Distribution-Free Risk-Controlled Adaptive Evidence Acquisition
+# Distribution-Free Risk-Controlled Adaptive Evidence Acquisition for Hallucination-Resistant Small Language Models
 
 Code accompanying the paper
 
